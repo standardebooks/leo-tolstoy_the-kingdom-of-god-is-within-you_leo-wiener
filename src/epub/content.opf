@@ -38,18 +38,18 @@
 		<meta property="file-as" refines="#fulltitle">The Kingdom of God Is Within You</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Christianity--Controversial literature</dc:subject>
-		<dc:subject id="subject-2">Evil, Non-resistance to</dc:subject>
-		<dc:subject id="subject-3">Nonviolence--Religious aspects--Christianity</dc:subject>
-		<dc:subject id="subject-4">Government, Resistance to--Religious aspects--Christianity</dc:subject>
-		<dc:subject id="subject-5">Christianity--Essence, genius, nature</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85025228</meta>
+		<dc:subject id="subject-2">Evil, Non-resistance to</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85046020</meta>
+		<dc:subject id="subject-3">Nonviolence--Religious aspects--Christianity</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008108439</meta>
+		<dc:subject id="subject-4">Government, Resistance to--Religious aspects--Christianity</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85056039</meta>
+		<dc:subject id="subject-5">Christianity--Essence, genius, nature</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85025230</meta>
 		<meta property="schema:genre">Nonfiction</meta>
